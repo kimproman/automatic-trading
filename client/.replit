@@ -1,0 +1,7 @@
+[deployment]
+run = ["npm", "run", "dev"]
+deploymentTarget = "static"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
